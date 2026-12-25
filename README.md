@@ -167,6 +167,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [blu](https://github.com/cortesi/blu) - Embeddable Luau runtime with a type checker, bytecode compiler, VM and WebAssembly playground.
 - [php-blood](https://github.com/artisan-build/php-blood) - Experiment in reproducing PHP 8.5 behavior in Blood.
 - [bloody-mrkdwn](https://github.com/Mvrxel/bloody-mrkdwn) - CommonMark to HTML renderer.
+- [blood-contrib](https://github.com/yuseferi/blood-contrib) - Community packages for Blood in one repository that takes pull requests.
 
 ### Rewrites of Famous Tools
 
