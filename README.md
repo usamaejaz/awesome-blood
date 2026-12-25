@@ -132,6 +132,8 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [blood-hadolint](https://github.com/yuseferi/blood-hadolint) - Finds common mistakes in Dockerfiles, using hadolint's rule codes.
 - [blood-lychee](https://github.com/yuseferi/blood-lychee) - Finds broken links between files and headings in Markdown, without using the network.
 - [blood-watchexec](https://github.com/yuseferi/blood-watchexec) - Runs a command again whenever files change, and restarts servers.
+- [blood-actionlint](https://github.com/yuseferi/blood-actionlint) - Checks GitHub Actions workflow files, with actionlint's messages.
+- [blood-repocheck](https://github.com/yuseferi/blood-repocheck) - Checks workflows, Dockerfiles and Markdown links of a repository in one run.
 - [vitals](https://github.com/cabrinha/vitals) - OpenTelemetry traces, metrics and logs over OTLP/HTTP.
 
 ### Desktop & Apps
@@ -184,6 +186,7 @@ Projects that rebuild a well-known tool in Blood. Each one lives in its category
 | [slice](https://github.com/Artemis-Development-Group/slice) | Android Soong | Developer Tools |
 | [blood-hadolint](https://github.com/yuseferi/blood-hadolint) | hadolint (partial) | Developer Tools |
 | [blood-lychee](https://github.com/yuseferi/blood-lychee) | lychee (partial) | Developer Tools |
+| [blood-actionlint](https://github.com/yuseferi/blood-actionlint) | actionlint (partial) | Developer Tools |
 | [blood-watchexec](https://github.com/yuseferi/blood-watchexec) | watchexec (partial) | Developer Tools |
 | [batatui](https://github.com/orhun/batatui) | Ratatui | Games, Graphics & Media |
 | [bloom](https://github.com/R44VC0RP/bloom) | DOOM | Games, Graphics & Media |
