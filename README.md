@@ -128,6 +128,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [slice](https://github.com/Artemis-Development-Group/slice) - Reimplementation of Android's Soong build system.
 - [bliggity](https://github.com/Den1zzDev/bliggity) - Unofficial Blood rewrite of ziggity, a Git TUI.
 - [bleet](https://github.com/maria-rcks/bleet) - Run jobs on whichever machine has room, and see them all on one page.
+- [blood-load](https://github.com/yuseferi/blood-load) - HTTP load tester that reports requests per second, latency percentiles and errors.
 - [vitals](https://github.com/cabrinha/vitals) - OpenTelemetry traces, metrics and logs over OTLP/HTTP.
 
 ### Desktop & Apps
