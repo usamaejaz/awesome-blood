@@ -129,6 +129,9 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [bliggity](https://github.com/Den1zzDev/bliggity) - Unofficial Blood rewrite of ziggity, a Git TUI.
 - [bleet](https://github.com/maria-rcks/bleet) - Run jobs on whichever machine has room, and see them all on one page.
 - [blood-load](https://github.com/yuseferi/blood-load) - HTTP load tester that reports requests per second, latency percentiles and errors.
+- [blood-hadolint](https://github.com/yuseferi/blood-hadolint) - Finds common mistakes in Dockerfiles, using hadolint's rule codes.
+- [blood-lychee](https://github.com/yuseferi/blood-lychee) - Finds broken links between files and headings in Markdown, without using the network.
+- [blood-watchexec](https://github.com/yuseferi/blood-watchexec) - Runs a command again whenever files change, and restarts servers.
 - [vitals](https://github.com/cabrinha/vitals) - OpenTelemetry traces, metrics and logs over OTLP/HTTP.
 
 ### Desktop & Apps
@@ -179,6 +182,9 @@ Projects that rebuild a well-known tool in Blood. Each one lives in its category
 | [bloody-tsc](https://github.com/smolcars/bloody-tsc) | TypeScript compiler | Developer Tools |
 | [gush](https://github.com/Grandbusta/gush) | npm | Developer Tools |
 | [slice](https://github.com/Artemis-Development-Group/slice) | Android Soong | Developer Tools |
+| [blood-hadolint](https://github.com/yuseferi/blood-hadolint) | hadolint (partial) | Developer Tools |
+| [blood-lychee](https://github.com/yuseferi/blood-lychee) | lychee (partial) | Developer Tools |
+| [blood-watchexec](https://github.com/yuseferi/blood-watchexec) | watchexec (partial) | Developer Tools |
 | [batatui](https://github.com/orhun/batatui) | Ratatui | Games, Graphics & Media |
 | [bloom](https://github.com/R44VC0RP/bloom) | DOOM | Games, Graphics & Media |
 | [bloodmpeg](https://github.com/HarjjotSinghh/bloodmpeg) | FFmpeg (subset) | Games, Graphics & Media |
