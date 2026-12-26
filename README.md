@@ -92,6 +92,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [bloodtop](https://github.com/sauryagur/bloodtop) - Minimal Linux terminal system monitor.
 - [bgron](https://github.com/vzkn/bgron) - gron rewritten in Blood, making JSON greppable.
 - [gyrase](https://github.com/zaydiscold/gyrase) - Search, align and clean up DNA and protein files.
+- [ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) - Sync and back up Claude Code state across machines, with git sync, encrypted archives, profiles and a TUI.
 
 ### Databases
 
