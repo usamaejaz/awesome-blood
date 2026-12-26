@@ -148,6 +148,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [clottr](https://github.com/maria-rcks/clottr) - Small screenshot tool for the Mac.
 - [bloodwork](https://github.com/needle-tools/bloodwork) - Native Mac app that shows your projects as living cells, drawn with WebGPU.
 - [vial](https://github.com/bentsignal/vial) - Small, native app to clip and record games.
+- [claret](https://github.com/TylerJNewman/claret) - Keyboard launcher for macOS that opens and switches between apps, finds files without Spotlight and tiles windows, written in Blood with an AppKit layer in Objective-C.
 
 ### Games, Graphics & Media
 
