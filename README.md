@@ -119,6 +119,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [first-blood](https://github.com/southpolesteve/first-blood) - Blood compiled to WebAssembly and running on Cloudflare Workers, with a [live demo](https://first-blood.southpolesteve.workers.dev).
 - [blood-react-compiler](https://github.com/saadel/blood-react-compiler) - A TSX/JSX React compiler written in Blood.
 - [bsoup](https://github.com/dallas-ng/bsoup) - Beautiful Soup for Blood: parse, search and edit HTML, even broken HTML.
+- [Blood Browser](https://github.com/context-dot-dev/blood-browser) - Headless browser written from scratch in Blood, with its own JavaScript engine and no Chromium, for scraping and automation with Playwright, Puppeteer and Selenium. [Website](https://bloodbrowser.context.dev/).
 
 ### Developer Tools
 
