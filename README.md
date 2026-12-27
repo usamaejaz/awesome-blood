@@ -101,6 +101,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [iceblood](https://github.com/nicosuave/iceblood) - Iceberg-native analytics engine.
 - [slaughterhouse](https://github.com/oorestisime/slaughterhouse) - Native ClickHouse client, no HTTP and no C.
 - [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - MongoDB client.
+- [linq](https://github.com/dzmitrys-dev/linq-blood-lang) - Pre-alpha query library for Blood with C# LINQ-style operators over lists and streams, and a typed SQL builder for SQLite and PostgreSQL.
 
 ### Networking
 
