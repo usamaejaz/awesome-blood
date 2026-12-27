@@ -177,6 +177,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [bloody-mrkdwn](https://github.com/Mvrxel/bloody-mrkdwn) - CommonMark to HTML renderer.
 - [blood-contrib](https://github.com/yuseferi/blood-contrib) - Community packages for Blood in one repository that takes pull requests.
 - [graphql-blood](https://github.com/bl42/graphql-blood) - Experimental GraphQL server library with typed resolvers, DataLoader batching and HTTP routing.
+- [blood-mail](https://github.com/simciudev/blood-mail) - Experimental email library with SMTP, 11 provider APIs and an in-memory outbox for tests.
 
 ### Rewrites of Famous Tools
 
