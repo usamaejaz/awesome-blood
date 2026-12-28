@@ -123,6 +123,8 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 
 ### Developer Tools
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
+
 - [bloody-tsc](https://github.com/smolcars/bloody-tsc) - Experimental port of the TypeScript 7 compiler.
 - [tsb](https://github.com/mjackson/tsb) - A small, fast TypeScript compiler written in Blood.
 - [gush](https://github.com/Grandbusta/gush) - Drop-in npm replacement that installs from a shared store.
