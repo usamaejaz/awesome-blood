@@ -136,6 +136,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [blood-actionlint](https://github.com/yuseferi/blood-actionlint) - Checks GitHub Actions workflow files, with actionlint's messages.
 - [blood-repocheck](https://github.com/yuseferi/blood-repocheck) - Checks workflows, Dockerfiles and Markdown links of a repository in one run.
 - [vitals](https://github.com/cabrinha/vitals) - OpenTelemetry traces, metrics and logs over OTLP/HTTP.
+- [bcloc](https://github.com/caspiano/blood-cloc) - Counts code, comments and blank lines by language.
 
 ### Desktop & Apps
 
