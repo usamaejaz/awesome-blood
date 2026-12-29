@@ -117,6 +117,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 
 - [artery](https://github.com/matthewp/artery) - Cloudflare Workers in Blood.
 - [blade](https://github.com/ryuzcorp/blade) - Durable Objects-style actor runtime written in Blood.
+- [bleedability](https://github.com/v2nt/bleedability) - Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability.
 - [blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) - HTML and CSS to PDF without a browser, in one WebAssembly file of about a third of a megabyte. [Try it online](https://luis-silva.me/blood-pdf/).
 - [first-blood](https://github.com/southpolesteve/first-blood) - Blood compiled to WebAssembly and running on Cloudflare Workers, with a [live demo](https://first-blood.southpolesteve.workers.dev).
 - [blood-react-compiler](https://github.com/saadel/blood-react-compiler) - A TSX/JSX React compiler written in Blood.
