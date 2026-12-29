@@ -154,7 +154,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [vial](https://github.com/bentsignal/vial) - Small, native app to clip and record games.
 - [claret](https://github.com/TylerJNewman/claret) - Keyboard launcher for macOS that opens and switches between apps, finds files without Spotlight and tiles windows, written in Blood with an AppKit layer in Objective-C.
 - [Traylit](https://github.com/PranshuBasak/Traylit) - Windows tray app with sixty small image, video, audio, text and file tools, rewritten from QUANT.
-- [BloodLoss](https://github.com/LevitateOS/blood) - Tools of a Linux distribution where your own AI agent looks after the system, and a change that breaks it has a way back.
+- [BloodLoss](https://github.com/LevitateOS/bloodloss) - Tools of a Linux distribution where your own AI agent looks after the system, and a change that breaks it has a way back.
 
 ### Games, Graphics & Media
 
