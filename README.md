@@ -126,6 +126,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 
 ### Developer Tools
 
+- [BloodC](https://github.com/jnibarger01/bloodc) - A C compiler written in Blood targeting x86-64 Linux through LLVM, capable of compiling unmodified SQLite and CPython.
 - [bloody-tsc](https://github.com/smolcars/bloody-tsc) - Experimental port of the TypeScript 7 compiler.
 - [tsb](https://github.com/mjackson/tsb) - A small, fast TypeScript compiler written in Blood.
 - [gush](https://github.com/Grandbusta/gush) - Drop-in npm replacement that installs from a shared store.
