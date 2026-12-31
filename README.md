@@ -126,6 +126,8 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [bsoup](https://github.com/dallas-ng/bsoup) - Beautiful Soup for Blood: parse, search and edit HTML, even broken HTML.
 - [Blood Browser](https://github.com/context-dot-dev/blood-browser) - Headless browser written from scratch in Blood, with its own JavaScript engine and no Chromium, for scraping and automation with Playwright, Puppeteer and Selenium. [Website](https://bloodbrowser.context.dev/).
 - [Kardio](https://github.com/dzmitrys-dev/kardio) - Pre-alpha web framework for Blood with an HTTP server, app scaffolding, code generators and contract checks that suggest patches.
+- [Bloodstat](https://github.com/ogentoai/bloodstat) - Product analytics in one program that takes events from PostHog's own SDKs, with funnels, session replays, feature flags, surveys and error tracking.
+- [Blood SEO](https://github.com/ogentoai/bloodseo) - OpenSEO rebuilt in Blood: keyword research, rank tracking, backlinks, site audits and AI visibility for people and for agents over MCP, with paid data from treg.to.
 
 ### Developer Tools
 
@@ -213,6 +215,8 @@ Projects that rebuild a well-known tool in Blood. Each one lives in its category
 | [llama.blood](https://github.com/Traves-Theberge/llama.blood) | llama.cpp | AI / ML |
 | [bsoup](https://github.com/dallas-ng/bsoup) | Beautiful Soup | Web / WASM |
 | [Pulse](https://github.com/SnaetWarre/pulse) | Redis | Databases |
+| [Bloodstat](https://github.com/ogentoai/bloodstat) | PostHog (subset) | Web / WASM |
+| [Blood SEO](https://github.com/ogentoai/bloodseo) | OpenSEO | Web / WASM |
 
 ## Benchmarks
 
