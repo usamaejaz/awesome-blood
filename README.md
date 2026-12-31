@@ -104,6 +104,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [slaughterhouse](https://github.com/oorestisime/slaughterhouse) - Native ClickHouse client, no HTTP and no C.
 - [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - MongoDB client.
 - [linq](https://github.com/dzmitrys-dev/linq-blood-lang) - Pre-alpha query library for Blood with C# LINQ-style operators over lists and streams, and a typed SQL builder for SQLite and PostgreSQL.
+- [blood-mssql](https://github.com/culpritsql/blood-mssql) - SQL Server driver written in Blood with streaming queries and bulk copy over TDS 8.0.
 
 ### Networking
 
