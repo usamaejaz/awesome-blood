@@ -183,6 +183,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [blood-contrib](https://github.com/yuseferi/blood-contrib) - Community packages for Blood in one repository that takes pull requests.
 - [graphql-blood](https://github.com/bl42/graphql-blood) - Experimental GraphQL server library with typed resolvers, DataLoader batching and HTTP routing.
 - [blood-mail](https://github.com/simciudev/blood-mail) - Experimental email library with SMTP, 11 provider APIs and an in-memory outbox for tests.
+- [dexpaprika-sdk-blood](https://github.com/coinpaprika/dexpaprika-sdk-blood) - Official SDK for the DexPaprika API: pools, tokens, candles and live prices from decentralized exchanges. Pre-1.0.
 
 ### Rewrites of Famous Tools
 
