@@ -145,6 +145,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [vitals](https://github.com/cabrinha/vitals) - OpenTelemetry traces, metrics and logs over OTLP/HTTP.
 - [bcloc](https://github.com/caspiano/blood-cloc) - Counts code, comments and blank lines by language.
 - [Bloodcept](https://github.com/codeceptjs/bloodcept) - JavaScript test runner with Blood Browser included.
+- [bloodbank](https://github.com/wes/bloodbank) - Package index and docs site for Blood, itself written in Blood; crawls public manifests on GitHub and shows capability badges and API docs.
 
 ### Desktop & Apps
 
