@@ -51,6 +51,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [Bloodlings](https://github.com/mcncl/bloodlings) - A guide for learning Blood.
 - [blood-samples](https://github.com/closetheloop-dev/blood-samples) - Small programs written side by side in Blood, TypeScript and Rust.
 - [blood-in-the-browser](https://github.com/blood-school/blood-in-the-browser) - Unofficial build of Blood's checker and test runner compiled to WebAssembly, so you can check Blood in a web page.
+- [AI prompts for small scripts](https://github.com/drunk-kraken/ai-prompts-for-small-scripts?utm_source=usamaejaz-awesome-blood&utm_medium=awesome-list&utm_campaign=blood-ene&utm_content=sub-02) - Six prompts for asking an AI assistant to write small everyday scripts, with an AGENTS.md file for Blood 0.0.28.
 
 ## Tools & Editor Support
 
