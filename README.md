@@ -158,7 +158,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [bloodwork](https://github.com/needle-tools/bloodwork) - Native Mac app that shows your projects as living cells, drawn with WebGPU.
 - [vial](https://github.com/bentsignal/vial) - Small, native app to clip and record games.
 - [claret](https://github.com/TylerJNewman/claret) - Keyboard launcher for macOS that opens and switches between apps, finds files without Spotlight and tiles windows, written in Blood with an AppKit layer in Objective-C.
-- [Traylit](https://github.com/PranshuBasak/Traylit) - Windows tray app with sixty small image, video, audio, text and file tools, rewritten from QUANT.
+- [BloodTray](https://github.com/PranshuBasak/BloodTray) - Windows tray app with 103 small tools for images, video, audio, text, the screen and the phone, rewritten from QUANT.
 
 ### Games, Graphics & Media
 
