@@ -159,6 +159,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [vial](https://github.com/bentsignal/vial) - Small, native app to clip and record games.
 - [claret](https://github.com/TylerJNewman/claret) - Keyboard launcher for macOS that opens and switches between apps, finds files without Spotlight and tiles windows, written in Blood with an AppKit layer in Objective-C.
 - [Traylit](https://github.com/PranshuBasak/Traylit) - Windows tray app with sixty small image, video, audio, text and file tools, rewritten from QUANT.
+- [Drip](https://github.com/kriai/drip) - Push-to-talk dictation for macOS that types what you say at the cursor, with speech recognition on the Mac itself.
 
 ### Games, Graphics & Media
 
