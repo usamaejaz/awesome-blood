@@ -114,6 +114,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [vessel](https://github.com/cabrinha/vessel) - Native Kubernetes client.
 - [discord.blood](https://github.com/infinitytmbots/discord.blood) - Discord bot library with slash commands, components and sharding.
 - [blood-dav](https://github.com/blood-labs/blood-dav) - Experimental standalone WebDAV server for macOS and Linux, written in Blood and distributed as a single native binary.
+- [bloopsub](https://github.com/fathiraz/bloopsub) - A lightweight in-memory Google Cloud Pub/Sub emulator written in Blood supporting gRPC and REST for local development and tests.
 
 ### Web / WASM
 
