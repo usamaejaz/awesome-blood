@@ -60,6 +60,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [blood-mode](https://github.com/0xhenrique/blood-mode) - Emacs major mode.
 - [blood-ts-mode](https://github.com/GodJeam/blood-ts-mode) - Emacs Tree-sitter major mode with Eglot support.
 - [blud](https://github.com/2na3k/blud) - Standalone Blood language server written in Blood, with VS Code, Zed and Neovim integrations.
+- [Clew](https://github.com/RutaTang/Clew) - Code reading app that helps you understand Blood codebases.
 - [blood-nix](https://github.com/grisetio/blood-nix) - Nix packages, modules, templates and a hermetic builder for Blood.
 - [blood-anything](https://github.com/vincentkoc/blood-anything) - Port one function at a time to Blood: record the original, compile the port, and catch behavior changes before switching.
 - [paint2blood](https://github.com/haalp/paint2blood) - Agent skill that ports Python, Go, TypeScript and Rust to Blood, checked and benchmarked against the original.
