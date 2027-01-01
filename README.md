@@ -174,6 +174,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [bloodmpeg](https://github.com/HarjjotSinghh/bloodmpeg) - `bmpeg`, a media converter with FFmpeg-style commands that runs without FFmpeg installed (prototype, subset of workflows).
 - [remux.blood](https://github.com/8bury/remux.blood) - Read, write and remux MKV, WebM, MP4 and MOV in pure Blood.
 - [Bloodopolis](https://github.com/SuarezPM/bloodopolis) - Port of the Micropolis city simulation that runs 1,000 cities at once in a browser tab.
+- [Liquid Blood](https://github.com/Abaans/liquid-blood) - Native liquid glass renderer for macOS and Linux that bends and lights what is behind a shape, with a command line tool and an MCP server.
 
 ### Libraries
 
