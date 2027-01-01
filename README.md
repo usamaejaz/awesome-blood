@@ -159,6 +159,9 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [vial](https://github.com/bentsignal/vial) - Small, native app to clip and record games.
 - [claret](https://github.com/TylerJNewman/claret) - Keyboard launcher for macOS that opens and switches between apps, finds files without Spotlight and tiles windows, written in Blood with an AppKit layer in Objective-C.
 - [Traylit](https://github.com/PranshuBasak/Traylit) - Windows tray app with sixty small image, video, audio, text and file tools, rewritten from QUANT.
+- [Bloodsheet](https://github.com/santhoshkammari/bloodsheet) - Native Linux spreadsheet that opens CSV, XLSX and Parquet files.
+- [Bloodtalk](https://github.com/santhoshkammari/bloodtalk) - Offline English push-to-talk dictation for Linux on X11, with speech recognition on the CPU.
+- [bloodbrowser](https://github.com/santhoshkammari/bloodbrowser) - Web browser for Linux with built-in ad blocking, based on Hemoglobin.
 
 ### Games, Graphics & Media
 
