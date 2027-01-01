@@ -81,6 +81,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [chat-title](https://github.com/letstri/chat-title) - A tiny model that names a chat from its first message, running on CPU with no dependencies.
 - [type-o](https://github.com/oorestisime/type-o) - The AI SDK, in Blood.
 - [Murmur](https://github.com/mattmartinez/Murmur) - Local, background push-to-talk dictation for Hyprland and other Wayland desktops.
+- [Sweat Hub](https://github.com/shorastes/sweat) - Local-first agent hub and MCP gateway (Blood core with a small Rust HTTPS fetcher) that validates, audits, locks and syncs `SKILL.md` skills, instructions and MCP servers across 14 AI coding agents.
 
 ### CLI Tools
 
