@@ -111,6 +111,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - Send files between two computers with a short code. End-to-end encrypted, no accounts.
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Web framework where one API definition gives you the server, OpenAPI, an MCP server, auth and typed clients.
 - [blood-aws](https://github.com/guizmaii-opensource/blood-aws) - Unofficial AWS SDK generated from AWS's Smithy models.
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) - Manage many TCP connections from one event loop with per-connection deadlines.
 - [vessel](https://github.com/cabrinha/vessel) - Native Kubernetes client.
 - [discord.blood](https://github.com/infinitytmbots/discord.blood) - Discord bot library with slash commands, components and sharding.
 - [blood-dav](https://github.com/blood-labs/blood-dav) - Experimental standalone WebDAV server for macOS and Linux, written in Blood and distributed as a single native binary.
