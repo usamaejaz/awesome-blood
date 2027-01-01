@@ -81,6 +81,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [chat-title](https://github.com/letstri/chat-title) - A tiny model that names a chat from its first message, running on CPU with no dependencies.
 - [type-o](https://github.com/oorestisime/type-o) - The AI SDK, in Blood.
 - [Murmur](https://github.com/mattmartinez/Murmur) - Local, background push-to-talk dictation for Hyprland and other Wayland desktops.
+- [Heme (useCallback)](https://github.com/useCallback/heme) - Machine learning library: tensors and autograd, LLM training and LoRA fine-tuning, CPU inference with an OpenAI-compatible server, safetensors/GGUF/ONNX, tokenizers and DataFrames.
 
 ### CLI Tools
 
