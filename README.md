@@ -94,6 +94,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [bgron](https://github.com/vzkn/bgron) - gron rewritten in Blood, making JSON greppable.
 - [gyrase](https://github.com/zaydiscold/gyrase) - Search, align and clean up DNA and protein files.
 - [ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) - Sync and back up Claude Code state across machines, with git sync, encrypted archives, profiles and a TUI.
+- [Coldblood](https://github.com/0motionguy/coldblood) - Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly.
 
 ### Databases
 
