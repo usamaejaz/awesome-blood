@@ -159,6 +159,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [vial](https://github.com/bentsignal/vial) - Small, native app to clip and record games.
 - [claret](https://github.com/TylerJNewman/claret) - Keyboard launcher for macOS that opens and switches between apps, finds files without Spotlight and tiles windows, written in Blood with an AppKit layer in Objective-C.
 - [Traylit](https://github.com/PranshuBasak/Traylit) - Windows tray app with sixty small image, video, audio, text and file tools, rewritten from QUANT.
+- [Chromectomy](https://github.com/Ennyw/chromectomy) - Desktop app for Windows, macOS and Linux that finds copies of Chrome bundled inside other apps, shows which are outdated, and helps remove them.
 
 ### Games, Graphics & Media
 
